@@ -40,3 +40,27 @@ Repositories progress through `incubating`, `active`, `maintenance`,
 `deprecated`, and `archived`. Migration closure requires audit,
 standardization, CI, security, release continuity, verification, and
 operational validation.
+
+## Quarterly access review
+
+An Organization Owner and a second authorized reviewer perform and document an
+access review once per calendar quarter. The review covers:
+
+- Organization Owners, Members, Outside Collaborators, and inactive accounts;
+- Team membership, Security Manager membership, and direct repository access;
+- GitHub Apps, approved OAuth Apps, and fine-grained PAT access where visible;
+- deploy keys and organization- or repository-level webhooks;
+- organization, repository, environment, and automation secrets and variables;
+- repository ownership, confirming that every active repository has a valid
+  `owner-team` custom property and matching Team access.
+
+The review record contains only the review date, reviewers, scope, findings,
+remediation owner, due date, and completion status. Private member data,
+credentials, secret values, recovery information, and sensitive access details
+must not be published in this repository. Store any restricted evidence in an
+approved private administrative system.
+
+High-risk findings, including a single-Owner condition, unknown direct access,
+stale credentials, unowned active repositories, or excessive automation
+permissions, require tracked remediation. Emergency access changes are reviewed
+again after the incident is closed.
